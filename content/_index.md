@@ -10,9 +10,16 @@ I was born in Nanyang, a quiet inland city of China, in the 1980s, a period of d
 
 After completing my PhD, I joined a large reproductive medicine center affiliated with Zhengzhou University, which performs approximately 7,000 IVF/ART (in vitro fertilization/assisted reproductive technology) cycles annually. As an assistant professor, I carried out several funded projects on preimplantation development and worked closely with physicians and nurses. subsequently I joined in an HKEX-listed pharmacy company, led marketing development for reproductive health products—including ovulation-related hormones, an ovulation app, and antibiotics. Lately I worked as a clinical embryologist at a fertility center in Guangdong Province, home to China’s largest number of fertility centers and ART cycles.
 
-During the COVID-19 period, I worked in the Department of Human Genetics at the David Geffen School of Medicine at UCLA, California. My research there involved two projects: placental organoid induction and the evolution of sex chromosomes in planarians.
+During the COVID-19 period (2019.9-2020.9), I worked in the Department of Human Genetics at the David Geffen School of Medicine at UCLA, California. My research there involved two projects: placental organoid induction and the evolution of sex chromosomes in planarians.
 
 I moved to Osaka, Japan in 2023 and laterly to Fukuoka, where I continue my academic career on embryo development and reproductive medicine. In this fast-moving field, where scientific advances raise profound humanity questions, an open mind and an interdisciplinary perspective remain essential.
+
+
+**Education**
+2010.9-2016.6 PhD (Developmental Biology). Institute of Genetics and Developmental Biology, Chinese Academy of Sciences (IGDB Beijing, CAS)
+2007.9-2010.6 M.S. (Medical Genetics). Second Military Medical University (Shanghai) 
+2003.9-2007.6 B.S. (Marine Bio-Pharmacy). Shanghai Ocean University 
+
 
 ## Contact
 
