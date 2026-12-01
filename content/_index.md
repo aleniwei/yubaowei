@@ -17,9 +17,11 @@ I moved to Osaka, Japan in 2023 and laterly to Fukuoka, where I continue my acad
 
 ## Education
 
-2010.9-2016.6 PhD (Developmental Biology). Institute of Genetics and Developmental Biology, Chinese Academy of Sciences (IGDB Beijing, CAS)
-2007.9-2010.6 M.S. (Medical Genetics). Second Military Medical University (Shanghai) 
-2003.9-2007.6 B.S. (Marine Bio-Pharmacy). Shanghai Ocean University 
+2010.9-2016.6 PhD (Developmental Biology). Institute of Genetics and Developmental Biology, Chinese Academy of Sciences (IGDB Beijing, CAS).
+
+2007.9-2010.6 M.S. (Medical Genetics). Second Military Medical University (Shanghai).
+
+2003.9-2007.6 B.S. (Marine Bio-Pharmacy). Shanghai Ocean University. 
 
 
 ## Contact
