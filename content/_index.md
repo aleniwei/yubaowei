@@ -26,7 +26,7 @@ I moved to Osaka, Japan in 2023 and laterly to Fukuoka, where I continue my acad
 
 Department of Animal and Marine Biology, Kyushu University  
 744 Motooka, Nishi-ku, Fukuoka 819-0395, Japan  
-Email: baowny[at]gmail.com 
+Email: baowny[at]gmail.com  
 Researchmap: https://researchmap.jp/drwei  
 LinkedIn: https://www.linkedin.com/in/yubao-wei-8b43707b/  
 Scholar: https://scholar.google.com/citations?user=4ZYfsR4AAAAJ&hl=en
